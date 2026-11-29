@@ -1,0 +1,23 @@
+{
+  "scope": "community",
+  "model": "gpt-4.1-mini",
+  "search_events": 1,
+  "usage": {
+    "input_tokens": 9789,
+    "input_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 0,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 0
+      }
+    },
+    "output_tokens": 364,
+    "output_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "total_tokens": 10153
+  },
+  "response_id": "resp_022770bea6289bfa006b0c9ac148d487d2802ff44cc9b3d1d3",
+  "pricing": "OpenAI account usage dashboard; dollar cap not guaranteed"
+}
