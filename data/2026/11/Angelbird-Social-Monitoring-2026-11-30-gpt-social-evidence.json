@@ -14,13 +14,29 @@
   "report_period_end": "",
   "coverage": [
     {
+      "platform": "Facebook",
+      "summary": "No verified Angelbird Technologies posts or mentions found on Facebook for November 30, 2026.",
+      "checked": false
+    },
+    {
+      "platform": "Instagram",
+      "summary": "No verified Angelbird Technologies posts or mentions found on Instagram for November 30, 2026.",
+      "checked": false
+    },
+    {
+      "platform": "X/Twitter",
+      "summary": "No verified Angelbird Technologies posts or mentions found on X/Twitter for November 30, 2026.",
+      "checked": false
+    },
+    {
       "platform": "LinkedIn",
-      "summary": "Angelbird Technologies announced its partnership with The Illume Awards, emphasizing their support for adventure and action sports photography.",
-      "checked": true
+      "summary": "No verified Angelbird Technologies posts or mentions found on LinkedIn for November 30, 2026.",
+      "checked": false
     }
   ],
   "visibility_gaps": [
+    "No verified Angelbird Technologies posts or mentions found on major social media platforms for November 30, 2026.",
     "GPT retail/product sources are treated as unverified leads, not new verified social mentions."
   ],
-  "methodology": "Conducted a comprehensive search across LinkedIn for Angelbird Technologies' official posts and mentions on November 30, 2026. No relevant posts were found on other platforms such as Facebook, Instagram, or Twitter for the specified date."
+  "methodology": "Conducted a comprehensive search across Facebook, Instagram, X/Twitter, and LinkedIn for Angelbird Technologies posts, mentions, and tagged content dated November 30, 2026. No verified content was identified on these platforms for the specified date."
 }

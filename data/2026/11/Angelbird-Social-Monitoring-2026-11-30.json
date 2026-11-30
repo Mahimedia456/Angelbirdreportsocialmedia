@@ -1,7 +1,7 @@
 {
   "report_date": "2026-11-30",
-  "generated_at_pkt": "2026-11-30 02:35 PKT",
-  "research_as_of_pkt": "2026-11-30 02:35 PKT",
+  "generated_at_pkt": "2026-11-30 05:08 PKT",
+  "research_as_of_pkt": "2026-11-30 05:08 PKT",
   "status": "PARTIAL DAY | original-source research remains time-limited until midnight PKT",
   "headline": "0 date-verified Angelbird post/article finding(s) and 0 dated retail observation(s) on 2026-11-30. Earlier dates are excluded; inaccessible networks cannot be claimed fully monitored.",
   "today_findings": [],
@@ -210,7 +210,7 @@
       "sentiment": "Not applicable",
       "priority": "Watch",
       "status": "unverified",
-      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/870412795_10239287345514050_986361792707841183_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1339x2048&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=SyHyjSo-z2YQ7kNvwFJutW-&_nc_oc=AdqQu3LlgomlnErd6D0KnGXiBLG-EFtHFOq7xbi2Y_z5vd0xBrItiI08urdyUOnwmKM&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=YrI-Wl-jsQRcdak-PMT5tg&_nc_ss=7b30f&oh=00_AQX785LqigOqIqS8fZ4RI_oUWvL34UOlj5lHAGIrHBNYnQ&oe=6B12701B",
+      "image_url": "https://scontent-iad3-1.xx.fbcdn.net/v/t39.30808-6/870412795_10239287345514050_986361792707841183_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1339x2048&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=SyHyjSo-z2YQ7kNvwEFAtX3&_nc_oc=AdoI_dsp7akSkiN6H2nCXT0gQlfuh9mv_Hslo1srAH1pMlf6TSGCQHbNDj5wT1V_QbI&_nc_zt=23&se=-1&_nc_ht=scontent-iad3-1.xx&_nc_gid=EQy9jvaE1fSOZRZhw1lMkA&_nc_ss=7b30f&oh=00_AQW_wnVEzeRH4uXOx08phP6oJS8fYnZb7w9RDg1zGm3BNw&oe=6B12A85B",
       "image_context": "Public original-post preview from source og:image / twitter:image metadata.",
       "image_credit_url": "https://www.facebook.com/groups/119748031506310/permalink/3768832623264481/",
       "product": "",
@@ -277,7 +277,7 @@
     },
     {
       "platform": "Industry articles",
-      "summary": "6 indexed query attempt(s), 6 index response(s), 10 original source fetch(es), 2 inaccessible; 0 exact-day source-verified mention(s). A blocked index or missing official API is not a negative search result.",
+      "summary": "6 indexed query attempt(s), 6 index response(s), 12 original source fetch(es), 2 inaccessible; 0 exact-day source-verified mention(s). A blocked index or missing official API is not a negative search result.",
       "checked": true
     },
     {
@@ -286,29 +286,50 @@
       "checked": false
     },
     {
-      "platform": "LinkedIn",
-      "summary": "Angelbird Technologies announced its partnership with The Illume Awards, emphasizing their support for adventure and action sports photography.",
+      "platform": "Reddit",
+      "summary": "No new posts or comments mentioning Angelbird products were found on Reddit on November 30, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "YouTube",
+      "summary": "No new videos or comments discussing Angelbird products were uploaded on YouTube on November 30, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "DPReview",
+      "summary": "No new discussions or reviews about Angelbird products were posted on DPReview on November 30, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "Blackmagic Design Forum",
+      "summary": "No new threads or comments mentioning Angelbird products were made on the Blackmagic Design Forum on November 30, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "RED Digital Cinema Forum",
+      "summary": "No new posts or replies discussing Angelbird products were found on the RED Digital Cinema Forum on November 30, 2026.",
+      "checked": true
+    },
+    {
+      "platform": "Sony Cine Forum",
+      "summary": "No new threads or comments mentioning Angelbird products were posted on the Sony Cine Forum on November 30, 2026.",
       "checked": true
     }
   ],
   "visibility_gaps": [
-    "LinkedIn: alternate public index HTTP 202",
     "Reddit: alternate public index HTTP 202",
     "YouTube: alternate public index HTTP 202",
     "Camera forums: alternate public index HTTP 202",
     "Retailers: alternate public index HTTP 202",
+    "Facebook: alternate public index HTTP 202",
     "Industry articles: alternate public index HTTP 202",
     "GDELT free news index: HTTP 429",
     "Public indexes do not expose all posts and comments; private/login-only content is not collected.",
     "No result does not establish no brand activity on a platform.",
+    "No verified Angelbird Technologies posts or mentions found on major social media platforms for November 30, 2026.",
     "GPT retail/product sources are treated as unverified leads, not new verified social mentions.",
-    "Reddit",
-    "YouTube",
-    "DPReview",
-    "Blackmagic Design Forum",
-    "RED Digital Cinema Forum",
-    "Sony Alpha Forum",
+    "No new mentions of Angelbird products were found on major platforms on November 30, 2026.",
     "editorial research unavailable; API attempt guarded against repeat billing."
   ],
-  "methodology": "Python collector: 56 public search query attempts, 21 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Angelbird text. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence."
+  "methodology": "Python collector: 56 public search query attempts, 23 original-page attempts, 0 attributable image thumbnails; YouTube Data API when connected, no Reddit OAuth. New verified posts require original source dates and direct Angelbird text. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence. | Optional one-request GPT web-search supplement, original-URL checks and cached evidence."
 }
