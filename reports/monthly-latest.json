@@ -1,0 +1,503 @@
+{
+  "period": "monthly",
+  "start": "2026-12-01",
+  "end": "2026-12-01",
+  "path": "reports/2026/12/Angelbird-Social-Monitoring-Monthly-2026-12-01_to_2026-12-01.pdf",
+  "snapshots": 1,
+  "archived_findings": 0,
+  "dated_findings": 2,
+  "unverified_leads": 0,
+  "platform_counts": {
+    "Facebook": 0,
+    "Instagram": 0,
+    "X / Twitter": 0,
+    "LinkedIn": 0,
+    "Reddit": 0,
+    "YouTube": 2,
+    "Camera Forums": 0,
+    "Google / News / Articles": 0,
+    "Retailers": 0
+  },
+  "sentiment_counts": {
+    "Neutral": 2
+  },
+  "observed_product_labels": {
+    "Angelbird CFexpress": 1
+  },
+  "record_type_counts": {
+    "video": 2
+  },
+  "platform_discovery_leads": {
+    "Facebook": 0,
+    "Instagram": 0,
+    "X / Twitter": 0,
+    "LinkedIn": 0,
+    "Reddit": 0,
+    "YouTube": 0,
+    "Camera Forums": 0,
+    "Google / News / Articles": 0,
+    "Retailers": 0
+  },
+  "unique_social_url_groups": 2,
+  "linked_reply_excerpts": 1,
+  "daily_coverage_percent": 100.0,
+  "source_media": {
+    "embedded_verified": 2,
+    "linked_verified": 2,
+    "embedded_leads": 0,
+    "linked_leads": 0,
+    "missing_media_verified": 0
+  },
+  "retail_observations_count": 0,
+  "official_catalog_items": 79,
+  "official_catalog_pages": 36,
+  "brand_scope_mode": "brand_wide_all_products_services_and_mentions",
+  "retailer_store_counts": {},
+  "retailer_price_reference_count": 0,
+  "retail_unique_urls": 0,
+  "post_analytics_rows": [
+    [
+      "Facebook",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Instagram",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "X / Twitter",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "LinkedIn",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Reddit",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "YouTube",
+      0,
+      2,
+      0,
+      0,
+      0,
+      1,
+      "19",
+      "0",
+      "1"
+    ],
+    [
+      "Camera Forums",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Google / News / Articles",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ],
+    [
+      "Retailers",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "N/A",
+      "N/A",
+      "N/A"
+    ]
+  ],
+  "platform_kpi_rows": [
+    [
+      "Facebook",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Instagram",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "X / Twitter",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "LinkedIn",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Reddit",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "YouTube",
+      2,
+      0,
+      2,
+      2,
+      2,
+      0
+    ],
+    [
+      "Camera Forums",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Google / News / Articles",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Retailers",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "kpi_card_groups": [
+    [
+      "SOURCE COVERAGE",
+      [
+        [
+          "Dated sources",
+          2
+        ],
+        [
+          "Pending leads",
+          0
+        ],
+        [
+          "Unique source URLs",
+          2
+        ],
+        [
+          "Days captured",
+          "1/1"
+        ]
+      ]
+    ],
+    [
+      "OBSERVED ENGAGEMENT",
+      [
+        [
+          "Views",
+          19
+        ],
+        [
+          "Likes",
+          0
+        ],
+        [
+          "Comments",
+          1
+        ],
+        [
+          "Shares",
+          null
+        ]
+      ]
+    ],
+    [
+      "OVERALL SENTIMENT",
+      [
+        [
+          "Positive",
+          0
+        ],
+        [
+          "Negative",
+          0
+        ],
+        [
+          "Neutral",
+          2
+        ],
+        [
+          "Questions",
+          0
+        ]
+      ]
+    ],
+    [
+      "POST FORMATS",
+      [
+        [
+          "Posts",
+          0
+        ],
+        [
+          "Videos",
+          2
+        ],
+        [
+          "Reels",
+          0
+        ],
+        [
+          "Stories",
+          0
+        ]
+      ]
+    ],
+    [
+      "ADDITIONAL ENGAGEMENT AND EVIDENCE",
+      [
+        [
+          "Reactions",
+          null
+        ],
+        [
+          "Reposts",
+          null
+        ],
+        [
+          "Linked replies",
+          1
+        ],
+        [
+          "Cached images",
+          2
+        ]
+      ]
+    ],
+    [
+      "SUPPORTING RECORDS",
+      [
+        [
+          "Retail entries",
+          0
+        ],
+        [
+          "Articles",
+          0
+        ],
+        [
+          "Comment findings",
+          0
+        ],
+        [
+          "Not classified",
+          0
+        ]
+      ]
+    ],
+    [
+      "OFFICIAL PRODUCT CATALOG | SEPARATE SNAPSHOT",
+      [
+        [
+          "Catalog products",
+          79
+        ],
+        [
+          "Catalog pages",
+          36
+        ],
+        [
+          "Listing access errors",
+          0
+        ],
+        [
+          "Catalog source",
+          "Manufacturer"
+        ]
+      ]
+    ]
+  ],
+  "pending_reference_metrics": {},
+  "rejected_synthetic_example_urls": [],
+  "overall_kpi": {
+    "dated_records": 2,
+    "pending_leads": 0,
+    "metrics": {
+      "views": 19,
+      "likes": 0,
+      "comments": 1,
+      "shares": null,
+      "reactions": null,
+      "reposts": null
+    },
+    "metric_source_counts": {
+      "views": 2,
+      "likes": 2,
+      "comments": 2,
+      "shares": 0,
+      "reactions": 0,
+      "reposts": 0
+    },
+    "sentiment": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 2,
+      "question": 0,
+      "not_applicable": 0
+    }
+  },
+  "platform_sentiment_rows": [
+    [
+      "Facebook",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Instagram",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "X / Twitter",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "LinkedIn",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Reddit",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "YouTube",
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      "Camera Forums",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Google / News / Articles",
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      "Retailers",
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ]
+}
