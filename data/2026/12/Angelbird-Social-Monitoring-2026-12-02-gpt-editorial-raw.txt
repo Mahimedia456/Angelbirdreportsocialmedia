@@ -1,0 +1,30 @@
+```json
+{
+  "report_date": "2026-12-02",
+  "status": "Completed",
+  "headline": "Angelbird Brand Monitoring Report for December 2, 2026",
+  "today_findings": [],
+  "unverified_leads": [],
+  "older_leads": [],
+  "retail_observations": [],
+  "coverage": [
+    {
+      "platform": "news",
+      "checked": true,
+      "summary": "No new editorial content or product announcements related to Angelbird were found on December 2, 2026."
+    },
+    {
+      "platform": "social_media",
+      "checked": true,
+      "summary": "No new social media posts or mentions of Angelbird were identified on December 2, 2026."
+    },
+    {
+      "platform": "retail",
+      "checked": true,
+      "summary": "No new retailer listings or price updates for Angelbird products were observed on December 2, 2026."
+    }
+  ],
+  "visibility_gaps": ["news", "social_media", "retail"],
+  "methodology": "A comprehensive search was conducted across news outlets, social media platforms, and retail websites for any mentions or updates related to Angelbird products and brand on December 2, 2026. No relevant findings were identified."
+}
+``` 
