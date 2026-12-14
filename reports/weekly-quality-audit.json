@@ -1,13 +1,13 @@
 {
   "period": "weekly",
-  "report": "reports/2026/12/Angelbird-Social-Monitoring-Weekly-2026-12-01_to_2026-12-07.pdf",
-  "pages": 5,
-  "pdf_bytes": 78506,
-  "expected_dated_records": 2,
+  "report": "reports/2026/12/Angelbird-Social-Monitoring-Weekly-2026-12-08_to_2026-12-14.pdf",
+  "pages": 4,
+  "pdf_bytes": 66571,
+  "expected_dated_records": 1,
   "expected_leads": 0,
-  "original_source_links_in_pdf": 8,
-  "embedded_pdf_image_xobjects": 2,
-  "images_reported_in_manifest": 2,
+  "original_source_links_in_pdf": 4,
+  "embedded_pdf_image_xobjects": 1,
+  "images_reported_in_manifest": 1,
   "required_sections_checked": [
     "EXECUTIVE KPI DASHBOARD",
     "OVERALL SENTIMENT",
@@ -27,5 +27,5 @@
   "missing_sections": [],
   "synthetic_placeholder_urls_found": false,
   "no_page_cap": true,
-  "source_dated_coverage_percent": 85.7
+  "source_dated_coverage_percent": 100.0
 }

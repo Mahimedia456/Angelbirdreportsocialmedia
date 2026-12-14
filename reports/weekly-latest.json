@@ -1,11 +1,11 @@
 {
   "period": "weekly",
-  "start": "2026-12-01",
-  "end": "2026-12-07",
-  "path": "reports/2026/12/Angelbird-Social-Monitoring-Weekly-2026-12-01_to_2026-12-07.pdf",
-  "snapshots": 6,
+  "start": "2026-12-08",
+  "end": "2026-12-14",
+  "path": "reports/2026/12/Angelbird-Social-Monitoring-Weekly-2026-12-08_to_2026-12-14.pdf",
+  "snapshots": 7,
   "archived_findings": 0,
-  "dated_findings": 2,
+  "dated_findings": 1,
   "unverified_leads": 0,
   "platform_counts": {
     "Facebook": 0,
@@ -13,19 +13,17 @@
     "X / Twitter": 0,
     "LinkedIn": 0,
     "Reddit": 0,
-    "YouTube": 2,
+    "YouTube": 1,
     "Camera Forums": 0,
     "Google / News / Articles": 0,
     "Retailers": 0
   },
   "sentiment_counts": {
-    "Neutral": 2
+    "Neutral": 1
   },
-  "observed_product_labels": {
-    "Angelbird CFexpress": 1
-  },
+  "observed_product_labels": {},
   "record_type_counts": {
-    "video": 2
+    "video": 1
   },
   "platform_discovery_leads": {
     "Facebook": 0,
@@ -38,12 +36,12 @@
     "Google / News / Articles": 0,
     "Retailers": 0
   },
-  "unique_social_url_groups": 2,
-  "linked_reply_excerpts": 1,
-  "daily_coverage_percent": 85.7,
+  "unique_social_url_groups": 1,
+  "linked_reply_excerpts": 0,
+  "daily_coverage_percent": 100.0,
   "source_media": {
-    "embedded_verified": 2,
-    "linked_verified": 2,
+    "embedded_verified": 1,
+    "linked_verified": 1,
     "embedded_leads": 0,
     "linked_leads": 0,
     "missing_media_verified": 0
@@ -119,14 +117,14 @@
     [
       "YouTube",
       0,
-      2,
-      0,
-      0,
-      0,
       1,
-      "19",
+      0,
+      0,
+      0,
+      0,
+      "1",
       "0",
-      "1"
+      "0"
     ],
     [
       "Camera Forums",
@@ -213,11 +211,11 @@
     ],
     [
       "YouTube",
-      2,
+      1,
       0,
-      2,
-      2,
-      2,
+      1,
+      1,
+      1,
       0
     ],
     [
@@ -254,7 +252,7 @@
       [
         [
           "Dated sources",
-          2
+          1
         ],
         [
           "Pending leads",
@@ -262,11 +260,11 @@
         ],
         [
           "Unique source URLs",
-          2
+          1
         ],
         [
           "Days captured",
-          "6/7"
+          "7/7"
         ]
       ]
     ],
@@ -275,7 +273,7 @@
       [
         [
           "Views",
-          19
+          1
         ],
         [
           "Likes",
@@ -283,7 +281,7 @@
         ],
         [
           "Comments",
-          1
+          0
         ],
         [
           "Shares",
@@ -304,7 +302,7 @@
         ],
         [
           "Neutral",
-          2
+          1
         ],
         [
           "Questions",
@@ -321,7 +319,7 @@
         ],
         [
           "Videos",
-          2
+          1
         ],
         [
           "Reels",
@@ -346,11 +344,11 @@
         ],
         [
           "Linked replies",
-          1
+          0
         ],
         [
           "Cached images",
-          2
+          1
         ]
       ]
     ],
@@ -400,20 +398,20 @@
   "pending_reference_metrics": {},
   "rejected_synthetic_example_urls": [],
   "overall_kpi": {
-    "dated_records": 2,
+    "dated_records": 1,
     "pending_leads": 0,
     "metrics": {
-      "views": 19,
+      "views": 1,
       "likes": 0,
-      "comments": 1,
+      "comments": 0,
       "shares": null,
       "reactions": null,
       "reposts": null
     },
     "metric_source_counts": {
-      "views": 2,
-      "likes": 2,
-      "comments": 2,
+      "views": 1,
+      "likes": 1,
+      "comments": 1,
       "shares": 0,
       "reactions": 0,
       "reposts": 0
@@ -421,7 +419,7 @@
     "sentiment": {
       "positive": 0,
       "negative": 0,
-      "neutral": 2,
+      "neutral": 1,
       "question": 0,
       "not_applicable": 0
     }
@@ -471,7 +469,7 @@
       "YouTube",
       0,
       0,
-      2,
+      1,
       0,
       0
     ],
