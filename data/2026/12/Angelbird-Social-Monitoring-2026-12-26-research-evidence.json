@@ -6,7 +6,7 @@
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Angelbird\" 2026-12-26",
-        "results": 10,
+        "results": 1,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -20,7 +20,7 @@
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com/posts/ \"Angelbird\" December 2026",
-        "results": 11,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -34,7 +34,7 @@
         "group": "Reddit",
         "stage": "search",
         "query": "site:reddit.com \"Angelbird\" 2026-12-26",
-        "results": 7,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -55,35 +55,35 @@
         "group": "Industry articles",
         "stage": "search",
         "query": "\"Angelbird\" industry news 2026-12-26",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Retailers",
         "stage": "search",
         "query": "\"Angelbird\" buy reseller inventory December 2026",
-        "results": 11,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Angelbird\" support OR firmware OR update OR customer December 2026",
-        "results": 10,
+        "results": 4,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com \"Angelbird\" tagged creator December 2026",
-        "results": 10,
+        "results": 4,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com \"Angelbird\" product OR partnership OR event December 2026",
-        "results": 2,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -132,7 +132,7 @@
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Angelbird\" \"Not available Two color options New\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -202,21 +202,21 @@
         "group": "Instagram",
         "stage": "search",
         "query": "site:instagram.com/reel/ \"Angelbird\" December 2026",
-        "results": 10,
+        "results": 5,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com/posts/ \"Angelbird\" \"CFexpress\" December 2026",
-        "results": 10,
+        "results": 2,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "X / Twitter",
         "stage": "search",
         "query": "site:twitter.com \"Angelbird\" announcement OR customer December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -237,7 +237,7 @@
         "group": "Camera forums",
         "stage": "search",
         "query": "site:dpreview.com/forums \"Angelbird\" \"card\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -272,14 +272,14 @@
         "group": "LinkedIn",
         "stage": "search",
         "query": "site:linkedin.com/posts/ \"Angelbird\" \"AV PRO\" December 2026",
-        "results": 13,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "X / Twitter",
         "stage": "search",
         "query": "site:x.com/status/ \"Angelbird\" 2026-12-26",
-        "results": 10,
+        "results": 3,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -300,7 +300,7 @@
         "group": "Camera forums",
         "stage": "search",
         "query": "site:forum.blackmagicdesign.com \"Angelbird\" \"December\" \"2026\"",
-        "results": 11,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -321,7 +321,7 @@
         "group": "Facebook",
         "stage": "search",
         "query": "site:facebook.com \"Angelbird\" \"CFast\" December 2026",
-        "results": 9,
+        "results": 10,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -349,14 +349,14 @@
         "group": "Reddit",
         "stage": "search",
         "query": "site:reddit.com/r/ \"Angelbird\" camera product problems December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
         "group": "Camera forums",
         "stage": "search",
         "query": "site:reddit.com/r/cinematography \"Angelbird\" December 2026",
-        "results": 10,
+        "results": 7,
         "index": "Bing public RSS, optional DDG fallback"
       },
       {
@@ -397,7 +397,8 @@
       {
         "stage": "free-news-search",
         "provider": "GDELT",
-        "state": "HTTP 429",
+        "returned": 0,
+        "candidates": 0,
         "source_verified": false
       },
       {
@@ -466,27 +467,27 @@
     ],
     "counts": {
       "YouTube.api_searches": 1,
-      "Facebook.wrong_source_domain": 69,
+      "Facebook.wrong_source_domain": 52,
       "Facebook.successful_queries": 7,
       "Facebook.brave_not_configured": 7,
       "Facebook.fallback_attempts": 1,
       "Facebook.queries": 7,
-      "Instagram.wrong_source_domain": 70,
+      "Instagram.wrong_source_domain": 59,
       "Instagram.successful_queries": 7,
       "Instagram.brave_not_configured": 7,
       "Instagram.fallback_attempts": 1,
       "Instagram.queries": 7,
-      "LinkedIn.wrong_source_domain": 66,
+      "LinkedIn.wrong_source_domain": 59,
       "LinkedIn.successful_queries": 7,
       "LinkedIn.brave_not_configured": 7,
       "LinkedIn.fallback_attempts": 1,
       "LinkedIn.queries": 7,
-      "X / Twitter.wrong_source_domain": 60,
+      "X / Twitter.wrong_source_domain": 50,
       "X / Twitter.successful_queries": 6,
       "X / Twitter.brave_not_configured": 6,
       "X / Twitter.fallback_attempts": 1,
       "X / Twitter.queries": 6,
-      "Reddit.wrong_source_domain": 48,
+      "Reddit.wrong_source_domain": 57,
       "Reddit.successful_queries": 6,
       "Reddit.brave_not_configured": 6,
       "Reddit.fallback_attempts": 1,
@@ -496,23 +497,23 @@
       "YouTube.brave_not_configured": 5,
       "YouTube.fallback_attempts": 1,
       "YouTube.queries": 5,
-      "Camera forums.wrong_source_domain": 61,
+      "Camera forums.wrong_source_domain": 54,
       "Camera forums.successful_queries": 6,
       "Camera forums.brave_not_configured": 6,
       "Camera forums.fallback_attempts": 1,
       "Camera forums.queries": 6,
-      "Industry articles.irrelevant_index_hits": 57,
+      "Industry articles.irrelevant_index_hits": 48,
       "Industry articles.successful_queries": 6,
       "Industry articles.brave_not_configured": 6,
       "Industry articles.fallback_attempts": 1,
       "Industry articles.queries": 6,
-      "Retailers.wrong_source_domain": 61,
+      "Retailers.wrong_source_domain": 60,
       "Retailers.successful_queries": 6,
       "Retailers.brave_not_configured": 6,
       "Retailers.fallback_attempts": 1,
       "Retailers.queries": 6,
-      "Reddit.irrelevant_index_hits": 9,
-      "Industry articles.wrong_source_domain": 3,
+      "Industry articles.wrong_source_domain": 9,
+      "Industry articles.gdelt_queries": 1,
       "Industry articles.candidates": 2,
       "Facebook.candidates": 3,
       "Reddit.candidates": 2,
@@ -537,21 +538,18 @@
     "data": [
       {
         "scope": "social",
-        "status": "failed",
-        "api_calls": "attempted",
-        "reason": "Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+        "status": "previous_attempt_protected",
+        "api_calls": 0
       },
       {
         "scope": "community",
-        "status": "failed",
-        "api_calls": "attempted",
-        "reason": "Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+        "status": "previous_attempt_protected",
+        "api_calls": 0
       },
       {
         "scope": "editorial",
-        "status": "failed",
-        "api_calls": "attempted",
-        "reason": "Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+        "status": "previous_attempt_protected",
+        "api_calls": 0
       }
     ]
   },
@@ -570,7 +568,7 @@
           "stage": "post-image-discovery",
           "url": "https://www.facebook.com/groups/119748031506310/permalink/3768832623264481/",
           "status": "original page advertised source preview",
-          "image_url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/870412795_10239287345514050_986361792707841183_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1339x2048&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=M0F0r1qTF4kQ7kNvwF9-2yi&_nc_oc=AdrD--V5pXjoG749JzBK2v5k3K_diZBOoIsnfSYgF-KTr402AdR4qBei7HRMZsVlZ04&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-1.xx&_nc_gid=gVEvmG6ZGfFedRKcpzRXCA&_nc_ss=7b30f&oh=00_AQXJQ4qrEg2cyvnsebAfsoDU0oBMvQC4c_Ujg4r2cY6LYQ&oe=6B347EDB"
+          "image_url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/870412795_10239287345514050_986361792707841183_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1339x2048&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=4ojf8kq15pMQ7kNvwHMugH_&_nc_oc=Adq2CBPBystv4TRrcObzeMUqEsl1lSmBWnlgqRW8cwxpCbBrGGhEduM2HIT3Fr5p1nc&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=JO7CUxnHcln0dztDKbzz6A&_nc_ss=7b30f&oh=00_AQWQd-oiLMOfTQHucMULeEdUf8ebFGcYbE-B1xaC7WtMBg&oe=6B35D05B"
         },
         {
           "stage": "post-image-discovery",
@@ -579,7 +577,7 @@
         },
         {
           "stage": "image",
-          "url": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-6/870412795_10239287345514050_986361792707841183_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1339x2048&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=M0F0r1qTF4kQ7kNvwF9-2yi&_nc_oc=AdrD--V5pXjoG749JzBK2v5k3K_diZBOoIsnfSYgF-KTr402AdR4qBei7HRMZsVlZ04&_nc_zt=23&se=-1&_nc_ht=scontent-sea5-1.xx&_nc_gid=gVEvmG6ZGfFedRKcpzRXCA&_nc_ss=7b30f&oh=00_AQXJQ4qrEg2cyvnsebAfsoDU0oBMvQC4c_Ujg4r2cY6LYQ&oe=6B347EDB",
+          "url": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.30808-6/870412795_10239287345514050_986361792707841183_n.jpg?stp=cp6_dst-jpegr_tt6&cstp=mx1339x2048&ctp=p600x600&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6376bf&_nc_ohc=4ojf8kq15pMQ7kNvwHMugH_&_nc_oc=Adq2CBPBystv4TRrcObzeMUqEsl1lSmBWnlgqRW8cwxpCbBrGGhEduM2HIT3Fr5p1nc&_nc_zt=23&se=-1&_nc_ht=scontent-ord5-2.xx&_nc_gid=JO7CUxnHcln0dztDKbzz6A&_nc_ss=7b30f&oh=00_AQWQd-oiLMOfTQHucMULeEdUf8ebFGcYbE-B1xaC7WtMBg&oe=6B35D05B",
           "result": "cached attributed thumbnail",
           "asset": "assets/2026/12/2026-12-26/original_001.jpg"
         }
